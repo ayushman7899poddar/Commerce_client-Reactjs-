@@ -152,6 +152,10 @@ const SummaryApi = {
     getOrderItems : {
         url : '/api/order/order-list',
         method : 'get'
+    },
+    generateAiMessage: {
+        url: '/api/outreach/genAi/chat/generate-message',
+        method: 'post'
     }
 }
 
